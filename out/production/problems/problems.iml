@@ -4,8 +4,10 @@
     <exclude-output />
     <content url="file://$MODULE_DIR$">
       <sourceFolder url="file://$MODULE_DIR$" isTestSource="false" />
-      <sourceFolder url="file://$MODULE_DIR$/Day1" isTestSource="false" />
-      <sourceFolder url="file://$MODULE_DIR$/Day2" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/ArraysHashing" isTestSource="false" packagePrefix="Day3" />
+      <sourceFolder url="file://$MODULE_DIR$/SlidingWindow" isTestSource="false" packagePrefix="Day8" />
+      <sourceFolder url="file://$MODULE_DIR$/Top20leetcode" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/TwoPointers" isTestSource="false" packagePrefix="Day7" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />

@@ -2,6 +2,8 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/Codechef/Codechef.iml" filepath="$PROJECT_DIR$/Codechef/Codechef.iml" />
+      <module fileurl="file://$PROJECT_DIR$/main/main.iml" filepath="$PROJECT_DIR$/main/main.iml" />
       <module fileurl="file://$PROJECT_DIR$/problems.iml" filepath="$PROJECT_DIR$/problems.iml" />
     </modules>
   </component>
